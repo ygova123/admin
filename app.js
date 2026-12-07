@@ -1,16 +1,50 @@
-import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
-import { auth } from "../js/firebase.js";
+
 import {
-  createHospitalId, deleteCatalogItem, deleteDietPlan, deleteHospital, deletePcosPlan,
-  markSampleContentReady, saveCatalogItem, saveDietPlan, saveDietQuestion, saveHospital, savePcosGuide, savePcosPlan,
-  seedSampleRecordsOnce, subscribeAdmin, subscribeCities, subscribeDietPlans,
-  subscribeDietQuestions, subscribeHospitals, subscribePcosGuide, subscribePcosPlans, subscribeTags,
-} from "../js/data.js";
-import { checkImageCount, compressHospitalImage, validateImage } from "../js/image-processing.js";
-import { renderIcons } from "../js/icons.js";
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+import { auth } from "./firebase.js";
+
 import {
-  SAMPLE_DIET_PLAN_ADDITIONS, SAMPLE_DIET_PLANS, SAMPLE_PCOS_GUIDE, SAMPLE_PCOS_PLANS,
-} from "../js/sample-content.js";
+  createHospitalId,
+  deleteCatalogItem,
+  deleteDietPlan,
+  deleteHospital,
+  deletePcosPlan,
+  markSampleContentReady,
+  saveCatalogItem,
+  saveDietPlan,
+  saveDietQuestion,
+  saveHospital,
+  savePcosGuide,
+  savePcosPlan,
+  seedSampleRecordsOnce,
+  subscribeAdmin,
+  subscribeCities,
+  subscribeDietPlans,
+  subscribeDietQuestions,
+  subscribeHospitals,
+  subscribePcosGuide,
+  subscribePcosPlans,
+  subscribeTags
+} from "./data.js";
+
+import {
+  checkImageCount,
+  compressHospitalImage,
+  validateImage
+} from "./image-processing.js";
+
+import { renderIcons } from "./icons.js";
+
+import {
+  SAMPLE_DIET_PLAN_ADDITIONS,
+  SAMPLE_DIET_PLANS,
+  SAMPLE_PCOS_GUIDE,
+  SAMPLE_PCOS_PLANS
+} from "./sample-content.js";
+
 
 const $ = (selector) => document.querySelector(selector);
 const state = {
